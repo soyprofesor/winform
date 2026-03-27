@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WinForms PRO — 3 Oylik To'liq Dastur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="winforms.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">
+    <span class="logo-bracket">[</span>&nbsp;WinForms PRO Curriculum&nbsp;<span class="logo-bracket">]</span>
+  </div>
+  <div class="header-right">
+    <div class="header-stat">Davomiyligi: <span>3 oy</span></div>
+    <div class="header-stat">Jami: <span>120 soat</span></div>
+    <div class="header-stat">Daraja: <span>PRO</span></div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-eyebrow">Faqat WinForms — Hech narsa qolmaydi</div>
+  <h1>
+    WinForms <span class="accent">Professional</span><br>
+    <span class="dim">3 Oylik To'liq Dastur</span>
+  </h1>
+  <p class="hero-desc">
+    Oddiy kontrollardan GDI+ custom drawing, MVP arxitekturasi, async UI, Owner-draw controls, printing, deployment gacha — hammasi. Kuniga 2 soat × 5 kun × 12 hafta.
+  </p>
+  <div class="hero-stats">
+    <div class="hstat"><div class="hstat-num">3</div><div class="hstat-label">Oy</div></div>
+    <div class="hstat"><div class="hstat-num">12</div><div class="hstat-label">Hafta</div></div>
+    <div class="hstat"><div class="hstat-num">60</div><div class="hstat-label">Kun</div></div>
+    <div class="hstat"><div class="hstat-num">120</div><div class="hstat-label">Soat</div></div>
+    <div class="hstat"><div class="hstat-num">50<sup>+</sup></div><div class="hstat-label">Mavzu</div></div>
+  </div>
+</div>
+
+<nav class="phase-nav">
+  <a class="pnav-item active" href="#m1" style="--pc:var(--c1);--pc-bg:var(--c1b)">
+    <span class="pnav-num" style="--pc:var(--c1);--pc-bg:var(--c1b)">OY 1</span> Foundation
+  </a>
+  <a class="pnav-item" href="#m2" style="--pc:var(--c2);--pc-bg:var(--c2b)">
+    <span class="pnav-num" style="--pc:var(--c2);--pc-bg:var(--c2b)">OY 2</span> Architecture & DB
+  </a>
+  <a class="pnav-item" href="#m3" style="--pc:var(--c3);--pc-bg:var(--c3b)">
+    <span class="pnav-num" style="--pc:var(--c3);--pc-bg:var(--c3b)">OY 3</span> PRO & Deploy
+  </a>
+</nav>
+
+<div class="content">
+
+<div class="top-legend">
+  <div class="leg"><span class="leg-dot" style="background:var(--c1)"></span>1-oy: Controls, Events, Binding, DataGrid</div>
+  <div class="leg"><span class="leg-dot" style="background:var(--c2)"></span>2-oy: MVP, Database, Async, DI</div>
+  <div class="leg"><span class="leg-dot" style="background:var(--c3)"></span>3-oy: GDI+, Custom Controls, Print, Deploy</div>
+  <div class="leg-right">▶ Haftani bosing — kunlik reja ochiladi</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     1-OY: FOUNDATION
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m1" style="--pc:var(--c1);--pc-bg:var(--c1b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">1-OY · HAFTA 1–4 · 40 SOAT</div>
+      <div class="phase-title">Foundation — Controls, Events,<br>Layout, Data Binding, DataGridView</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>Barcha asosiy kontrollar va mexanizmlar</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">Form lifecycle</span>
+        <span class="chip hot">50+ Controls</span>
+        <span class="chip hot">Event model chuqur</span>
+        <span class="chip hot">Layout Managers</span>
+        <span class="chip hot">MDI</span>
+        <span class="chip hot">BindingSource</span>
+        <span class="chip hot">BindingList&lt;T&gt;</span>
+        <span class="chip hot">INotifyPropertyChanged</span>
+        <span class="chip hot">DataGridView to'liq</span>
+        <span class="chip">Virtual Mode</span>
+        <span class="chip">Custom Columns</span>
+        <span class="chip">CurrencyManager</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">WinForms ning barcha asosiy kontrollari va mexanizmlarini ichidan tushunish. Event-driven programmingni chuqur egallash.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Har qanday UI ni noldan tez va to'g'ri qura olish.</div>
+    </div>
+  </div>
+
+  <!-- WEEK 1 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 1</span>
+      <div class="week-info">
+        <div class="week-title">WinForms arxitekturasi, Form lifecycle, Asosiy kontrollar</div>
+        <div class="week-sub">Message loop, Handle, Win32 mexanizmi, barcha asosiy kontrollar</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 1</div></div>
+        <div class="day-body">
+          <div class="day-topic">WinForms arxitekturasi — Win32 ustida, Message loop, Handle</div>
+          <div class="day-tags">
+            <span class="dtag h">Application.Run() — message pump</span>
+            <span class="dtag h">Windows Message (WM_*)</span>
+            <span class="dtag">HWND — window handle</span>
+            <span class="dtag h">Control.Handle property</span>
+            <span class="dtag">WndProc — override</span>
+            <span class="dtag">Designer.cs vs Form.cs — nima fark</span>
+            <span class="dtag">InitializeComponent() — ichida nima bor</span>
+          </div>
+          <div class="day-note">📝 Spy++ bilan WinForms messagellarini ko'rish — real Win32 mexanizmi</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 2</div></div>
+        <div class="day-body">
+          <div class="day-topic">Form lifecycle — Load, Shown, Activated, Closing, Closed, Dispose</div>
+          <div class="day-tags">
+            <span class="dtag h">Form.Load</span>
+            <span class="dtag h">Form.Shown</span>
+            <span class="dtag h">Form.Activated / Deactivate</span>
+            <span class="dtag h">Form.FormClosing — e.Cancel</span>
+            <span class="dtag h">Form.FormClosed</span>
+            <span class="dtag">Form.Dispose()</span>
+            <span class="dtag">Application.Exit() vs Form.Close()</span>
+            <span class="dtag">Environment.Exit()</span>
+          </div>
+          <div class="day-note">📝 Lifecycle tartibini console log bilan ko'rish — qaysi event qachon chaqiriladi</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 3</div></div>
+        <div class="day-body">
+          <div class="day-topic">Event model chuqur — delegate chain, += -= mexanizmi</div>
+          <div class="day-tags">
+            <span class="dtag h">Event handler delegate</span>
+            <span class="dtag h">EventArgs hierarchy</span>
+            <span class="dtag">sender object</span>
+            <span class="dtag h">+=, -= subscribe / unsubscribe</span>
+            <span class="dtag warn">Memory leak — unsubscribe qilmaslik</span>
+            <span class="dtag">Custom event yaratish</span>
+            <span class="dtag">Event bubbling yo'qligi — WinForms'da</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 4</div></div>
+        <div class="day-body">
+          <div class="day-topic">Asosiy input kontrollar — to'liq</div>
+          <div class="day-tags">
+            <span class="dtag h">TextBox — Multiline, PasswordChar, MaxLength</span>
+            <span class="dtag h">RichTextBox — RTF, formatting</span>
+            <span class="dtag h">MaskedTextBox — format mask</span>
+            <span class="dtag">NumericUpDown — min/max/increment</span>
+            <span class="dtag h">ComboBox — DropDown, DropDownList, Simple</span>
+            <span class="dtag">ListBox — MultiSelect, sorted</span>
+            <span class="dtag h">CheckedListBox</span>
+            <span class="dtag">DateTimePicker, MonthCalendar</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 5</div></div>
+        <div class="day-body">
+          <div class="day-topic">Display kontrollar + Dialog boxes</div>
+          <div class="day-tags">
+            <span class="dtag h">Label, LinkLabel</span>
+            <span class="dtag">PictureBox — SizeMode</span>
+            <span class="dtag h">ProgressBar — Marquee, Blocks</span>
+            <span class="dtag">TrackBar, ScrollBar</span>
+            <span class="dtag h">MessageBox — barcha overloadlar</span>
+            <span class="dtag h">OpenFileDialog, SaveFileDialog</span>
+            <span class="dtag">FolderBrowserDialog</span>
+            <span class="dtag">ColorDialog, FontDialog</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: To'liq profil to'ldirish formasi — barcha input kontrollar, validation, dialog</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 2 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 2</span>
+      <div class="week-info">
+        <div class="week-title">Layout, Container Controls, MenuStrip, MDI, TabControl</div>
+        <div class="week-sub">Professional UI tuzilishi, ko'p oynali ilovalar</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 6</div></div>
+        <div class="day-body">
+          <div class="day-topic">Layout mexanizmi — Anchor, Dock, AutoSize chuqur</div>
+          <div class="day-tags">
+            <span class="dtag h">Anchor — 4 ta tomonga</span>
+            <span class="dtag h">Dock — Fill, Top, Bottom, Left, Right</span>
+            <span class="dtag h">AutoSize va AutoSizeMode</span>
+            <span class="dtag">MinimumSize, MaximumSize</span>
+            <span class="dtag warn">Anchor vs Dock — qachon nima?</span>
+            <span class="dtag">SuspendLayout / ResumeLayout — performance</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 7</div></div>
+        <div class="day-body">
+          <div class="day-topic">Container kontrollar — Panel, GroupBox, SplitContainer, TableLayoutPanel</div>
+          <div class="day-tags">
+            <span class="dtag h">Panel, GroupBox</span>
+            <span class="dtag h">SplitContainer — resizable panes</span>
+            <span class="dtag h">TableLayoutPanel — grid layout</span>
+            <span class="dtag h">FlowLayoutPanel — flow layout</span>
+            <span class="dtag">ScrollableControl</span>
+            <span class="dtag">TabControl, TabPage</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 8</div></div>
+        <div class="day-body">
+          <div class="day-topic">MenuStrip, ContextMenuStrip, ToolStrip, StatusStrip</div>
+          <div class="day-tags">
+            <span class="dtag h">MenuStrip — top menu</span>
+            <span class="dtag h">ContextMenuStrip — right-click menu</span>
+            <span class="dtag h">ToolStrip — toolbar</span>
+            <span class="dtag h">StatusStrip — status bar</span>
+            <span class="dtag">ToolStripMenuItem, ToolStripButton, ToolStripSeparator</span>
+            <span class="dtag">Shortcut keys, CheckOnClick</span>
+            <span class="dtag">Dynamic menu items</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 9</div></div>
+        <div class="day-body">
+          <div class="day-topic">MDI (Multiple Document Interface) — to'liq</div>
+          <div class="day-tags">
+            <span class="dtag h">IsMdiContainer = true</span>
+            <span class="dtag h">MdiParent property</span>
+            <span class="dtag">MdiChildren collection</span>
+            <span class="dtag h">LayoutMdi — Cascade, TileHorizontal, TileVertical</span>
+            <span class="dtag">MdiChildActivate event</span>
+            <span class="dtag">ActiveMdiChild</span>
+            <span class="dtag warn">MDI vs Tabbed interface — qachon nima?</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 10</div></div>
+        <div class="day-body">
+          <div class="day-topic">TreeView, ListView, ImageList — professional ishlatish</div>
+          <div class="day-tags">
+            <span class="dtag h">TreeView — nodes, expand/collapse</span>
+            <span class="dtag">TreeNode.Tag property</span>
+            <span class="dtag h">ListView — Details, LargeIcon, SmallIcon, Tile</span>
+            <span class="dtag h">ListViewItem, SubItems</span>
+            <span class="dtag h">ImageList — 16x16 va 32x32</span>
+            <span class="dtag">Virtual mode ListView</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: File Explorer — TreeView (papkalar) + ListView (fayllar) + ContextMenu + MDI</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 3 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 3</span>
+      <div class="week-info">
+        <div class="week-title">Data Binding — chuqur va to'liq</div>
+        <div class="week-sub">BindingSource, BindingList, INotifyPropertyChanged, CurrencyManager</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 11</div></div>
+        <div class="day-body">
+          <div class="day-topic">Simple Binding — Control.DataBindings.Add() mexanizmi</div>
+          <div class="day-tags">
+            <span class="dtag h">DataBindings.Add()</span>
+            <span class="dtag h">DataSourceUpdateMode — OnValidation, OnPropertyChanged, Never</span>
+            <span class="dtag">ControlUpdateMode</span>
+            <span class="dtag h">Format va Parse events</span>
+            <span class="dtag">Binding.FormatString</span>
+            <span class="dtag">Two-way binding</span>
+          </div>
+          <div class="day-note">📝 TextBox ↔ Object property — ikki tomonga sinxronizatsiya qanday ishlaydi</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 12</div></div>
+        <div class="day-body">
+          <div class="day-topic">INotifyPropertyChanged — to'g'ri implementatsiya</div>
+          <div class="day-tags">
+            <span class="dtag h">INotifyPropertyChanged</span>
+            <span class="dtag h">PropertyChanged event</span>
+            <span class="dtag h">CallerMemberName attribute</span>
+            <span class="dtag">SetField helper method</span>
+            <span class="dtag warn">Manual va CallerMemberName farqi</span>
+            <span class="dtag">INotifyDataErrorInfo — validation</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 13</div></div>
+        <div class="day-body">
+          <div class="day-topic">BindingSource — WinForms binding hub</div>
+          <div class="day-tags">
+            <span class="dtag h">BindingSource — nima va nima uchun</span>
+            <span class="dtag h">DataSource = List / BindingList / DataTable</span>
+            <span class="dtag h">Current, Position, Count</span>
+            <span class="dtag h">MoveNext, MovePrevious, MoveFirst, MoveLast</span>
+            <span class="dtag">AddNew, RemoveCurrent</span>
+            <span class="dtag h">Filter property</span>
+            <span class="dtag">Sort property</span>
+            <span class="dtag">CurrentChanged, PositionChanged events</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 14</div></div>
+        <div class="day-body">
+          <div class="day-topic">BindingList&lt;T&gt; va ObservableCollection farqi</div>
+          <div class="day-tags">
+            <span class="dtag h">BindingList&lt;T&gt; — WinForms uchun</span>
+            <span class="dtag h">ListChanged event</span>
+            <span class="dtag h">AllowNew, AllowEdit, AllowRemove</span>
+            <span class="dtag warn">ObservableCollection WinForms'da — nima uchun yetarli emas</span>
+            <span class="dtag">SortableBindingList — custom</span>
+            <span class="dtag">IBindingListView — filtering</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 15</div></div>
+        <div class="day-body">
+          <div class="day-topic">Master-Detail binding, CurrencyManager</div>
+          <div class="day-tags">
+            <span class="dtag h">Master-Detail — BindingSource.DataMember</span>
+            <span class="dtag h">Related BindingSource</span>
+            <span class="dtag">CurrencyManager</span>
+            <span class="dtag">BindingManagerBase</span>
+            <span class="dtag h">Navigator kontrollar</span>
+            <span class="dtag">BindingNavigator</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Mijozlar va buyurtmalar — Master-Detail, BindingSource filter/sort, Navigator</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 4 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 4</span>
+      <div class="week-info">
+        <div class="week-title">DataGridView — to'liq va professional</div>
+        <div class="week-sub">Virtual mode, Custom columns, Sorting, Filtering, Cell styling, Events</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 16</div></div>
+        <div class="day-body">
+          <div class="day-topic">DataGridView asoslari — columns, rows, cells, binding</div>
+          <div class="day-tags">
+            <span class="dtag h">AutoGenerateColumns</span>
+            <span class="dtag h">DataGridViewColumn — DataPropertyName</span>
+            <span class="dtag">Column types: TextBox, CheckBox, ComboBox, Button, Image, Link</span>
+            <span class="dtag h">ReadOnly, Visible, Width, MinimumWidth</span>
+            <span class="dtag">Frozen columns</span>
+            <span class="dtag">Row headers, Column headers</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 17</div></div>
+        <div class="day-body">
+          <div class="day-topic">DataGridView events va editing</div>
+          <div class="day-tags">
+            <span class="dtag h">CellClick, CellDoubleClick</span>
+            <span class="dtag h">SelectionChanged</span>
+            <span class="dtag h">CellValueChanged, CellEndEdit</span>
+            <span class="dtag h">RowValidating, RowValidated</span>
+            <span class="dtag">UserAddedRow, UserDeletedRow</span>
+            <span class="dtag">CellFormatting — conditional formatting</span>
+            <span class="dtag">RowPrePaint, CellPainting — custom draw</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 18</div></div>
+        <div class="day-body">
+          <div class="day-topic">Sorting, Filtering, Pagination — manual implementatsiya</div>
+          <div class="day-tags">
+            <span class="dtag h">Column sorting — ColumnHeaderMouseClick</span>
+            <span class="dtag h">SortableBindingList implementatsiyasi</span>
+            <span class="dtag h">BindingSource.Filter — runtime filter</span>
+            <span class="dtag h">Pagination — manual (Take/Skip)</span>
+            <span class="dtag">Search box → real-time filter</span>
+            <span class="dtag">Multi-column sort</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 19</div></div>
+        <div class="day-body">
+          <div class="day-topic">Virtual Mode — millionlab satrlar uchun</div>
+          <div class="day-tags">
+            <span class="dtag h">VirtualMode = true</span>
+            <span class="dtag h">CellValueNeeded event</span>
+            <span class="dtag h">CellValuePushed event</span>
+            <span class="dtag">RowCount manual set</span>
+            <span class="dtag warn">Virtual mode vs bound mode — qachon nima?</span>
+            <span class="dtag">1 million qator — smooth scroll</span>
+          </div>
+          <div class="day-note">📝 1,000,000 ta qator — Virtual Mode bilan xotirani o'lchash</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 20</div></div>
+        <div class="day-body">
+          <div class="day-topic">Custom DataGridViewColumn — o'z column turini yaratish</div>
+          <div class="day-tags">
+            <span class="dtag h">DataGridViewColumn extend</span>
+            <span class="dtag h">DataGridViewCell extend</span>
+            <span class="dtag">InitializeEditingControl()</span>
+            <span class="dtag h">Rating column (yulduzlar)</span>
+            <span class="dtag">Progress bar column</span>
+            <span class="dtag">Color picker column</span>
+          </div>
+          <div class="day-note project">🏆 1-oy yakuniy loyiha: Ombor tizimi — DataGridView virtual mode, filter, sort, pagination, custom status column, export</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     2-OY: ARCHITECTURE + DATABASE + ASYNC + DI
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m2" style="--pc:var(--c2);--pc-bg:var(--c2b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">2-OY · HAFTA 5–8 · 40 SOAT</div>
+      <div class="phase-title">Architecture, Database,<br>Async UI &amp; Dependency Injection</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>Production-grade WinForms ilovasi</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">MVP Pattern</span>
+        <span class="chip hot">ADO.NET chuqur</span>
+        <span class="chip hot">EF Core + WinForms</span>
+        <span class="chip hot">Dapper</span>
+        <span class="chip hot">Stored Procedures</span>
+        <span class="chip hot">async/await UI</span>
+        <span class="chip hot">IProgress&lt;T&gt;</span>
+        <span class="chip hot">CancellationToken</span>
+        <span class="chip hot">Microsoft.Extensions.DI</span>
+        <span class="chip hot">Serilog</span>
+        <span class="chip">FluentValidation</span>
+        <span class="chip">ErrorProvider</span>
+        <span class="chip">Unit Testing WinForms</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">Professional arxitektura bilan enterprise darajadagi WinForms ilovasi yaratish. Database va async operatsiyalarni to'g'ri boshqarish.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Testlanadigan, maintainable, production-ready WinForms app.</div>
+    </div>
+  </div>
+
+  <!-- WEEK 5 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 5</span>
+      <div class="week-info">
+        <div class="week-title">MVP Pattern — WinForms uchun to'g'ri arxitektura</div>
+        <div class="week-sub">Model-View-Presenter, Interface segregation, Testability</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 21</div></div>
+        <div class="day-body">
+          <div class="day-topic">MVC vs MVP vs MVVM — WinForms uchun qaysi to'g'ri va nima uchun</div>
+          <div class="day-tags">
+            <span class="dtag h">MVP (Model-View-Presenter)</span>
+            <span class="dtag warn">MVVM WinForms'da — nima uchun qiyin</span>
+            <span class="dtag warn">MVC WinForms'da — nima uchun emas</span>
+            <span class="dtag h">Passive View vs Supervising Controller</span>
+            <span class="dtag">View interface (IView)</span>
+          </div>
+          <div class="day-note">📝 Taqqoslama: kodni o'qib MVP vs MVC farqini ko'rish</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 22</div></div>
+        <div class="day-body">
+          <div class="day-topic">MVP implementatsiyasi — IView, Presenter, Model</div>
+          <div class="day-tags">
+            <span class="dtag h">IView interface yaratish</span>
+            <span class="dtag h">Presenter class — View'ni bilmaydi</span>
+            <span class="dtag h">Form — IView ni implement qiladi</span>
+            <span class="dtag">Presenter ↔ View — event + method</span>
+            <span class="dtag">Model — business logic</span>
+            <span class="dtag">Presenter unit testi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 23</div></div>
+        <div class="day-body">
+          <div class="day-topic">Multi-form MVP — Form navigation, Presenter Factory</div>
+          <div class="day-tags">
+            <span class="dtag h">ApplicationController pattern</span>
+            <span class="dtag h">Form factory (IFormFactory)</span>
+            <span class="dtag">Presenter-to-Presenter communication</span>
+            <span class="dtag h">EventAggregator — loose coupling</span>
+            <span class="dtag">Modal dialog MVP</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 24</div></div>
+        <div class="day-body">
+          <div class="day-topic">Repository pattern + Service layer + WinForms</div>
+          <div class="day-tags">
+            <span class="dtag h">IRepository&lt;T&gt;</span>
+            <span class="dtag h">Service layer</span>
+            <span class="dtag">DTO — View modellari</span>
+            <span class="dtag">Presenter faqat Service bilan gaplashadi</span>
+            <span class="dtag h">N-tier: UI → Presenter → Service → Repository → DB</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 25</div></div>
+        <div class="day-body">
+          <div class="day-topic">MVP + Unit Testing — Presenter testlash</div>
+          <div class="day-tags">
+            <span class="dtag h">xUnit + Moq</span>
+            <span class="dtag h">IView mock — Moq bilan</span>
+            <span class="dtag">Presenter.LoadData() test</span>
+            <span class="dtag">Save, Delete, Search — test</span>
+            <span class="dtag warn">WinForms Form — test qilib bo'lmaydi, Presenter — bo'ladi</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Kontakt daftari — to'liq MVP, IView, Presenter tests, Repository</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 6 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 6</span>
+      <div class="week-info">
+        <div class="week-title">ADO.NET chuqur, EF Core, Dapper, Stored Procedures</div>
+        <div class="week-sub">Connection pooling, Transaction, Bulk operations, Oracle/SQL Server</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 26</div></div>
+        <div class="day-body">
+          <div class="day-topic">ADO.NET — connection, command, reader, adapter chuqur</div>
+          <div class="day-tags">
+            <span class="dtag h">SqlConnection — connection pooling ichki mexanizm</span>
+            <span class="dtag h">SqlCommand — CommandType.Text vs StoredProcedure</span>
+            <span class="dtag h">SqlDataReader — forward-only, fast</span>
+            <span class="dtag h">SqlDataAdapter — fill DataSet/DataTable</span>
+            <span class="dtag">SqlParameter — SQL injection oldini olish</span>
+            <span class="dtag warn">string concatenation — SQL injection</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 27</div></div>
+        <div class="day-body">
+          <div class="day-topic">Transaction boshqaruvi — ADO.NET va ambient transaction</div>
+          <div class="day-tags">
+            <span class="dtag h">SqlTransaction — Begin, Commit, Rollback</span>
+            <span class="dtag h">SavePoint</span>
+            <span class="dtag h">TransactionScope</span>
+            <span class="dtag">IsolationLevel — Read Uncommitted dan Serializable</span>
+            <span class="dtag warn">Deadlock scenariyasi</span>
+            <span class="dtag">Nested transaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 28</div></div>
+        <div class="day-body">
+          <div class="day-topic">Dapper + Stored Procedures — production pattern</div>
+          <div class="day-tags">
+            <span class="dtag h">Dapper Query, Execute, QueryMultiple</span>
+            <span class="dtag h">DynamicParameters</span>
+            <span class="dtag h">Stored Procedure call</span>
+            <span class="dtag">Output parameters</span>
+            <span class="dtag h">Multi-mapping — JOIN natijasi</span>
+            <span class="dtag">Async Dapper — QueryAsync</span>
+            <span class="dtag">Bulk insert — TVP (Table Valued Parameter)</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 29</div></div>
+        <div class="day-body">
+          <div class="day-topic">EF Core WinForms'da — DbContext lifetime, migrations</div>
+          <div class="day-tags">
+            <span class="dtag h">DbContext lifetime — WinForms'da to'g'ri</span>
+            <span class="dtag warn">Singleton DbContext — nima uchun xato</span>
+            <span class="dtag h">DbContext per-form pattern</span>
+            <span class="dtag">Code First migrations</span>
+            <span class="dtag h">EF Core + DataGridView binding</span>
+            <span class="dtag">Local cache — DbSet.Local</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 30</div></div>
+        <div class="day-body">
+          <div class="day-topic">DataTable, DataSet — legacy va zamonaviy foydalanish</div>
+          <div class="day-tags">
+            <span class="dtag h">DataTable — qachon hali ham kerak</span>
+            <span class="dtag">DataRow, DataColumn</span>
+            <span class="dtag h">DataTable → DataGridView binding</span>
+            <span class="dtag">DataTable.Select() — filtering</span>
+            <span class="dtag">DataView — sort va filter</span>
+            <span class="dtag warn">DataSet — qachon ishlatmaslik kerak</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: HR tizimi — Dapper + SP, EF Core, transaction, DataGridView binding</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 7 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 7</span>
+      <div class="week-info">
+        <div class="week-title">Async WinForms — async/await, IProgress&lt;T&gt;, Cancellation</div>
+        <div class="week-sub">UI thread, Invoke, async void xatarlari, BackgroundWorker vs async</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 31</div></div>
+        <div class="day-body">
+          <div class="day-topic">UI thread va cross-thread muammosi</div>
+          <div class="day-tags">
+            <span class="dtag h">UI thread — faqat shu thread UI o'zgartirishi mumkin</span>
+            <span class="dtag h">Cross-thread exception — InvalidOperationException</span>
+            <span class="dtag h">Control.Invoke() — UI thread'ga marshal</span>
+            <span class="dtag h">Control.BeginInvoke() — async marshal</span>
+            <span class="dtag">Control.InvokeRequired — tekshirish</span>
+            <span class="dtag">SynchronizationContext.Post / Send</span>
+          </div>
+          <div class="day-note">⚠️ Cross-thread bug yasash va tuzatish — amaliy</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 32</div></div>
+        <div class="day-body">
+          <div class="day-topic">BackgroundWorker — to'liq va chuqur</div>
+          <div class="day-tags">
+            <span class="dtag h">BackgroundWorker</span>
+            <span class="dtag h">DoWork event — background thread</span>
+            <span class="dtag h">ProgressChanged — UI thread</span>
+            <span class="dtag h">RunWorkerCompleted — UI thread</span>
+            <span class="dtag">WorkerReportsProgress = true</span>
+            <span class="dtag h">CancellationPending — manual cancel</span>
+            <span class="dtag warn">BackgroundWorker vs async/await — qachon nima?</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 33</div></div>
+        <div class="day-body">
+          <div class="day-topic">async/await WinForms'da — to'g'ri ishlatish</div>
+          <div class="day-tags">
+            <span class="dtag h">async void — faqat event handler'da</span>
+            <span class="dtag warn">async void xatarlari — exception yo'qolishi</span>
+            <span class="dtag h">async Task — to'g'ri pattern</span>
+            <span class="dtag h">SynchronizationContext — WinForms'da mavjud</span>
+            <span class="dtag">await — UI thread'ga qaytadi</span>
+            <span class="dtag h">ConfigureAwait(false) — WinForms'da ehtiyot</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 34</div></div>
+        <div class="day-body">
+          <div class="day-topic">IProgress&lt;T&gt;, ProgressBar, CancellationToken WinForms'da</div>
+          <div class="day-tags">
+            <span class="dtag h">IProgress&lt;T&gt;</span>
+            <span class="dtag h">Progress&lt;T&gt; — UI thread'ga post qiladi</span>
+            <span class="dtag h">ProgressBar update — thread-safe</span>
+            <span class="dtag h">CancellationTokenSource</span>
+            <span class="dtag">Cancel tugma — CancellationTokenSource.Cancel()</span>
+            <span class="dtag">OperationCanceledException — ushlash</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 35</div></div>
+        <div class="day-body">
+          <div class="day-topic">UI bloklanishi oldini olish — loading overlay, disable controls</div>
+          <div class="day-tags">
+            <span class="dtag h">UseWaitCursor = true</span>
+            <span class="dtag h">Controls enable/disable async davomida</span>
+            <span class="dtag h">Loading overlay — transparent panel</span>
+            <span class="dtag">Async initialization — Form.Load async</span>
+            <span class="dtag">Debounce — search box async</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Fayl importi — async, IProgress, ProgressBar, Cancel tugma, loading overlay</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 8 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 8</span>
+      <div class="week-info">
+        <div class="week-title">Validation, DI, Logging, Settings, 2-oy loyiha</div>
+        <div class="week-sub">FluentValidation, ErrorProvider, Microsoft.Extensions.DI, Serilog, app.config</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 36</div></div>
+        <div class="day-body">
+          <div class="day-topic">Validation — ErrorProvider, FluentValidation, IDataErrorInfo</div>
+          <div class="day-tags">
+            <span class="dtag h">ErrorProvider component</span>
+            <span class="dtag h">SetError(), SetIconAlignment()</span>
+            <span class="dtag h">IDataErrorInfo</span>
+            <span class="dtag h">INotifyDataErrorInfo</span>
+            <span class="dtag h">FluentValidation + WinForms</span>
+            <span class="dtag">Validating event</span>
+            <span class="dtag">AutoValidate property</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 37</div></div>
+        <div class="day-body">
+          <div class="day-topic">Microsoft.Extensions.DI — WinForms'da to'g'ri sozlash</div>
+          <div class="day-tags">
+            <span class="dtag h">ServiceCollection setup</span>
+            <span class="dtag h">Program.cs — DI bootstrap</span>
+            <span class="dtag h">Form'larni DI orqali olish</span>
+            <span class="dtag warn">Form'ni new bilan yaratish — nima uchun xato</span>
+            <span class="dtag">Scoped DbContext</span>
+            <span class="dtag">IServiceProvider.GetRequiredService()</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 38</div></div>
+        <div class="day-body">
+          <div class="day-topic">Logging — Serilog WinForms'da</div>
+          <div class="day-tags">
+            <span class="dtag h">Serilog setup</span>
+            <span class="dtag h">Sinks: File, Console, RichTextBox</span>
+            <span class="dtag">Structured logging</span>
+            <span class="dtag h">ILogger&lt;T&gt; DI orqali</span>
+            <span class="dtag">Global exception handler</span>
+            <span class="dtag">Application.ThreadException</span>
+            <span class="dtag">AppDomain.CurrentDomain.UnhandledException</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 39</div></div>
+        <div class="day-body">
+          <div class="day-topic">Settings — app.config, appsettings.json, user settings</div>
+          <div class="day-tags">
+            <span class="dtag h">app.config — connectionStrings, appSettings</span>
+            <span class="dtag h">appsettings.json + Microsoft.Extensions.Configuration</span>
+            <span class="dtag h">Properties.Settings — user-level settings</span>
+            <span class="dtag">Settings.Default.Save()</span>
+            <span class="dtag">Environment-specific configs</span>
+            <span class="dtag">Encrypt connectionString</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 40</div></div>
+        <div class="day-body">
+          <div class="day-topic">2-oy yakuniy loyiha taqdimoti</div>
+          <div class="day-tags"><span class="dtag h">LOYIHA TAQDIMOTI</span></div>
+          <div class="day-note project">🏆 2-oy yakuniy loyiha: Klinika boshqaruv tizimi — MVP, DI, EF Core + Dapper, async, FluentValidation, Serilog, DataGridView virtual mode, ProgressBar, Cancel</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     3-OY: GDI+, CUSTOM CONTROLS, PRINT, DEPLOY
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m3" style="--pc:var(--c3);--pc-bg:var(--c3b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">3-OY · HAFTA 9–12 · 40 SOAT</div>
+      <div class="phase-title">GDI+ Drawing, Custom Controls,<br>Printing, Deployment &amp; PRO Loyiha</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>WinForms ning eng chuqur qismi</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">GDI+ Graphics</span>
+        <span class="chip hot">Pen, Brush, Path</span>
+        <span class="chip hot">Double Buffering</span>
+        <span class="chip hot">Animation</span>
+        <span class="chip hot">Custom Control</span>
+        <span class="chip hot">UserControl PRO</span>
+        <span class="chip hot">Owner-draw</span>
+        <span class="chip hot">DPI Awareness</span>
+        <span class="chip hot">PrintDocument</span>
+        <span class="chip hot">PrintPreviewDialog</span>
+        <span class="chip hot">EPPlus Excel</span>
+        <span class="chip hot">iText7 PDF</span>
+        <span class="chip">Localization</span>
+        <span class="chip">NotifyIcon</span>
+        <span class="chip">Global Hotkey</span>
+        <span class="chip">ClickOnce</span>
+        <span class="chip">MSIX</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">WinForms ning eng chuqur qismlarini o'rganish. O'z kontrollarini yaratish, chiroyli UI chizish va professional deployment.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Windows Store'ga layoqatli, professional WinForms ilovasi yaratish.</div>
+    </div>
+  </div>
+
+  <!-- WEEK 9 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 9</span>
+      <div class="week-info">
+        <div class="week-title">GDI+ — Graphics, Shapes, Images, Text, Animation</div>
+        <div class="week-sub">System.Drawing, Pen, Brush, GraphicsPath, double buffering</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 41</div></div>
+        <div class="day-body">
+          <div class="day-topic">GDI+ asoslari — Graphics object, coordinate system</div>
+          <div class="day-tags">
+            <span class="dtag h">Graphics class</span>
+            <span class="dtag h">Paint event — e.Graphics</span>
+            <span class="dtag h">Graphics.FromImage()</span>
+            <span class="dtag">Coordinate system — pixels</span>
+            <span class="dtag">Clipping region</span>
+            <span class="dtag h">Invalidate() — repaint</span>
+            <span class="dtag">Update() vs Refresh()</span>
+            <span class="dtag">RenderingHint — antialiasing</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 42</div></div>
+        <div class="day-body">
+          <div class="day-topic">Pen, Brush, Color — to'liq</div>
+          <div class="day-tags">
+            <span class="dtag h">Pen — width, DashStyle, EndCap, LineJoin</span>
+            <span class="dtag h">SolidBrush</span>
+            <span class="dtag h">LinearGradientBrush</span>
+            <span class="dtag h">TextureBrush</span>
+            <span class="dtag">HatchBrush</span>
+            <span class="dtag h">Color — ARGB, FromArgb, Named colors</span>
+            <span class="dtag warn">Pen va Brush IDisposable — using qilish shart</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 43</div></div>
+        <div class="day-body">
+          <div class="day-topic">Shapes, Paths, Transforms</div>
+          <div class="day-tags">
+            <span class="dtag h">DrawLine, DrawRectangle, DrawEllipse, DrawArc</span>
+            <span class="dtag h">FillRectangle, FillEllipse, FillPolygon</span>
+            <span class="dtag h">GraphicsPath — murakkab shakllar</span>
+            <span class="dtag">AddBezier, AddCurve, AddString</span>
+            <span class="dtag h">Matrix — Translate, Rotate, Scale</span>
+            <span class="dtag">TranslateTransform, RotateTransform</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 44</div></div>
+        <div class="day-body">
+          <div class="day-topic">Text rendering, Images, Double Buffering</div>
+          <div class="day-tags">
+            <span class="dtag h">DrawString — Font, StringFormat</span>
+            <span class="dtag">MeasureString — text size</span>
+            <span class="dtag h">TextRenderer — ClearType</span>
+            <span class="dtag h">DrawImage — stretch, clip</span>
+            <span class="dtag h">Double Buffering — flicker yo'q</span>
+            <span class="dtag h">SetStyle(ControlStyles.DoubleBuffer)</span>
+            <span class="dtag">BufferedGraphics — manual</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 45</div></div>
+        <div class="day-body">
+          <div class="day-topic">Animation — Timer bilan smooth animation</div>
+          <div class="day-tags">
+            <span class="dtag h">System.Windows.Forms.Timer</span>
+            <span class="dtag h">Easing functions — linear, ease-in, ease-out</span>
+            <span class="dtag">Frame rate — 60fps</span>
+            <span class="dtag h">Animating position, size, color, opacity</span>
+            <span class="dtag">Sprite animation</span>
+            <span class="dtag warn">Timer interval — 16ms (60fps)</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Custom Dashboard — GDI+ bilan Pie chart, Line chart, Progress ring, animation</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 10 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 10</span>
+      <div class="week-info">
+        <div class="week-title">Custom Control va UserControl — PRO darajada yaratish</div>
+        <div class="week-sub">Owner-draw, Designer support, Events, Properties, DPI awareness</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 46</div></div>
+        <div class="day-body">
+          <div class="day-topic">UserControl vs Custom Control — qachon nima?</div>
+          <div class="day-tags">
+            <span class="dtag h">UserControl — existing controls kompozitsiyasi</span>
+            <span class="dtag h">Custom Control — Control'dan inherit, to'liq chizish</span>
+            <span class="dtag">Component — non-visual</span>
+            <span class="dtag h">Designer support — [DefaultValue], [Category], [Description]</span>
+            <span class="dtag">DesignerSerializationVisibility</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 47</div></div>
+        <div class="day-body">
+          <div class="day-topic">Custom Control yaratish — OnPaint, Hit testing, Mouse handling</div>
+          <div class="day-tags">
+            <span class="dtag h">OnPaint() override</span>
+            <span class="dtag h">OnMouseDown, OnMouseMove, OnMouseUp</span>
+            <span class="dtag h">Hit testing — nuqta shaklning ichidami?</span>
+            <span class="dtag">SetStyle() — optimizatsiya flaglar</span>
+            <span class="dtag h">Cursor.Current</span>
+            <span class="dtag">Focus va keyboard — OnKeyDown</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 48</div></div>
+        <div class="day-body">
+          <div class="day-topic">Owner-draw — ListBox, ComboBox, MenuItem, TabControl</div>
+          <div class="day-tags">
+            <span class="dtag h">DrawMode.OwnerDrawFixed / OwnerDrawVariable</span>
+            <span class="dtag h">DrawItem event — e.Graphics, e.Bounds</span>
+            <span class="dtag h">MeasureItem event</span>
+            <span class="dtag">Owner-draw ListBox — thumbnail + text</span>
+            <span class="dtag">Owner-draw ComboBox — colored items</span>
+            <span class="dtag h">TabControl — custom tab headers</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 49</div></div>
+        <div class="day-body">
+          <div class="day-topic">DPI Awareness — High DPI ekranlar uchun</div>
+          <div class="day-tags">
+            <span class="dtag h">DPI Awareness — manifest</span>
+            <span class="dtag h">PerMonitorV2 DPI awareness</span>
+            <span class="dtag h">DeviceDpi property</span>
+            <span class="dtag">ScaleBitmapLogicalToDevice()</span>
+            <span class="dtag">LogicalToDeviceUnits()</span>
+            <span class="dtag warn">Hardcoded pixel values — DPI muammosi</span>
+            <span class="dtag">Font scaling</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 50</div></div>
+        <div class="day-body">
+          <div class="day-topic">Theming — Dark/Light mode, custom color scheme</div>
+          <div class="day-tags">
+            <span class="dtag h">ColorScheme class — design pattern</span>
+            <span class="dtag h">SystemColors — OS color integration</span>
+            <span class="dtag">Windows dark mode detect — registry</span>
+            <span class="dtag h">DwmSetWindowAttribute — dark titlebar</span>
+            <span class="dtag">Runtime theme switching</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Custom kontrol kutubxonasi — RatingControl, ToggleSwitch, CircularProgressBar, ColoredListBox</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 11 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 11</span>
+      <div class="week-info">
+        <div class="week-title">Printing, Excel, PDF, Localization, Tray, Hotkeys</div>
+        <div class="week-sub">PrintDocument, EPPlus, iText7, multi-language, NotifyIcon</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 51</div></div>
+        <div class="day-body">
+          <div class="day-topic">Printing — PrintDocument, PrintPreviewDialog, PageSetupDialog</div>
+          <div class="day-tags">
+            <span class="dtag h">PrintDocument</span>
+            <span class="dtag h">PrintPage event — e.Graphics bilan chizish</span>
+            <span class="dtag h">PrintPreviewDialog</span>
+            <span class="dtag h">PrintDialog</span>
+            <span class="dtag">PageSetupDialog</span>
+            <span class="dtag h">Multi-page printing — hasMorePages</span>
+            <span class="dtag">Header, Footer chizish</span>
+            <span class="dtag">Printer settings — landscape, margins</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 52</div></div>
+        <div class="day-body">
+          <div class="day-topic">Excel export/import — EPPlus chuqur</div>
+          <div class="day-tags">
+            <span class="dtag h">EPPlus — ExcelPackage</span>
+            <span class="dtag h">ExcelWorksheet, ExcelRange</span>
+            <span class="dtag">Cell formatting — font, color, border</span>
+            <span class="dtag h">DataGridView → Excel export</span>
+            <span class="dtag h">Excel → DataTable import</span>
+            <span class="dtag">Formulas</span>
+            <span class="dtag h">Chart yaratish — EPPlus</span>
+            <span class="dtag">AutoFilter, Freeze panes</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 53</div></div>
+        <div class="day-body">
+          <div class="day-topic">PDF — iText7 va QuestPDF</div>
+          <div class="day-tags">
+            <span class="dtag h">iText7 — PdfDocument, PdfWriter</span>
+            <span class="dtag">Table, Cell, Paragraph</span>
+            <span class="dtag h">GDI+ → PDF render</span>
+            <span class="dtag h">QuestPDF — fluent API</span>
+            <span class="dtag">Header, Footer template</span>
+            <span class="dtag">Hisobot shakli — professional</span>
+            <span class="dtag">Barcode, QR code</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 54</div></div>
+        <div class="day-body">
+          <div class="day-topic">Localization — ko'p tilli ilova</div>
+          <div class="day-tags">
+            <span class="dtag h">ResourceManager</span>
+            <span class="dtag h">.resx fayllari — Strings.uz.resx, Strings.en.resx</span>
+            <span class="dtag h">Form.Localizable = true</span>
+            <span class="dtag">CultureInfo.CurrentUICulture</span>
+            <span class="dtag h">Runtime til almashtirish</span>
+            <span class="dtag">RTL support (Arabic, Hebrew)</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 55</div></div>
+        <div class="day-body">
+          <div class="day-topic">System Tray, Global Hotkey, Multi-monitor, Splash Screen</div>
+          <div class="day-tags">
+            <span class="dtag h">NotifyIcon — system tray</span>
+            <span class="dtag">ContextMenuStrip — tray menu</span>
+            <span class="dtag h">BalloonTip — notification</span>
+            <span class="dtag h">Global Hotkey — RegisterHotKey Win32</span>
+            <span class="dtag h">Screen.AllScreens — multi-monitor</span>
+            <span class="dtag">Working area — taskbar hisobi</span>
+            <span class="dtag h">Splash Screen — SplashForm</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Invoice generator — DataGridView + PDF export (iText7) + Excel + Print preview</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WEEK 12 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 12</span>
+      <div class="week-info">
+        <div class="week-title">🏆 YAKUNIY HAFTA — Deployment + PRO Loyiha + Graduation</div>
+        <div class="week-sub">ClickOnce, MSIX, auto-update, single-file publish, yakuniy loyiha taqdimoti</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 56</div></div>
+        <div class="day-body">
+          <div class="day-topic">ClickOnce deployment — publish, update, versioning</div>
+          <div class="day-tags">
+            <span class="dtag h">ClickOnce publish</span>
+            <span class="dtag h">ApplicationDeployment — auto-update</span>
+            <span class="dtag">Publish location — file share, web server</span>
+            <span class="dtag">Prerequisites — .NET runtime</span>
+            <span class="dtag h">Update check — startup yoki background</span>
+            <span class="dtag">Code signing — certificate</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 57</div></div>
+        <div class="day-body">
+          <div class="day-topic">MSIX packaging — Windows Store va sideload</div>
+          <div class="day-tags">
+            <span class="dtag h">MSIX — zamonaviy Windows packaging</span>
+            <span class="dtag h">Package.appxmanifest</span>
+            <span class="dtag">Windows Application Packaging Project</span>
+            <span class="dtag h">Single-file publish</span>
+            <span class="dtag">Self-contained deployment</span>
+            <span class="dtag">Trim unused assemblies</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 58</div></div>
+        <div class="day-body">
+          <div class="day-topic">Performance optimization — startup, memory, rendering</div>
+          <div class="day-tags">
+            <span class="dtag h">Startup time kamaytirish</span>
+            <span class="dtag">Lazy form loading</span>
+            <span class="dtag h">Memory profiling — dotMemory</span>
+            <span class="dtag">Virtual mode — katta data uchun</span>
+            <span class="dtag h">GDI handle leak — Spy++ bilan topish</span>
+            <span class="dtag">SuspendLayout / ResumeLayout</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 59</div></div>
+        <div class="day-body">
+          <div class="day-topic">3-oy yakuniy loyiha tayyor, GitHub, README</div>
+          <div class="day-tags">
+            <span class="dtag h">GitHub publish</span>
+            <span class="dtag">Releases — ClickOnce / MSIX</span>
+            <span class="dtag h">Professional README.md</span>
+            <span class="dtag">Screenshots, GIF demo</span>
+            <span class="dtag">Interview savollari — WinForms</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 60</div></div>
+        <div class="day-body">
+          <div class="day-topic">🎓 YAKUNIY TAQDIMOT — Sertifikat marosimi</div>
+          <div class="day-tags"><span class="dtag h">LOYIHA TAQDIMOTI</span></div>
+          <div class="day-note project">🏆 TABRIKLAYMIZ! 60 kun · 120 soat · WinForms PRO. Yakuniy loyiha: ERP modul — MVP, DI, EF Core + Dapper, async, GDI+ dashboard, custom controls, PDF/Excel, ClickOnce deploy. Siz endi WinForms Professional dasturchisiz!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<script src="winforms.js"></script>
+</body>
+</html>
